@@ -1,0 +1,21 @@
+/* public/style.css */
+body { font-family: sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+nav { background: #333; padding: 15px; }
+nav a { color: white; margin-right: 20px; text-decoration: none; cursor: pointer; }
+nav a:hover { text-decoration: underline; }
+
+.container { padding: 20px; max-width: 600px; margin: auto; background: white; margin-top: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+
+/* Form Styling */
+.form-group { margin-bottom: 20px; }
+input { width: 100%; padding: 10px; margin-top: 5px; box-sizing: border-box; }
+
+/* Requirement: Dynamic DOM Styles */
+.strength-meter { height: 10px; background: #eee; margin-top: 10px; border-radius: 5px; overflow: hidden; }
+#strength-bar { height: 100%; width: 0%; transition: width 0.3s, background-color 0.3s; }
+
+#password-requirements { list-style: none; padding: 0; font-size: 0.9em; }
+.invalid { color: red; }
+.valid { color: green; }
+#submit-btn:disabled { background: #ccc; cursor: not-allowed; }
+#submit-btn { background: #007bff; color: white; border: none; padding: 10px 20px; cursor: pointer; }

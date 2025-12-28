@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4: SPA & Complex Validation</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="/" data-link>Home</a>
+        <a href="/register" data-link>Register</a>
+        <a href="/about" data-link>About</a>
+    </nav>
+
+    <div id="app" class="container">
+        </div>
+
+    <template id="home-template">
+        <h1>Welcome to Task 4</h1>
+        <p>This is a Single Page Application (SPA) demonstration.</p>
+        <p>Click "Register" to see the complex validation and DOM manipulation.</p>
+    </template>
+
+    <template id="about-template">
+        <h1>About Us</h1>
+        <p>We are learning Dynamic DOM Manipulation and Client-Side Routing.</p>
+    </template>
+
+    <template id="register-template">
+        <h1>Create Account</h1>
+        <form id="complex-form">
+            <div class="form-group">
+                <label>Username:</label>
+                <input type="text" id="username" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Password:</label>
+                <input type="password" id="password" required>
+                <div class="strength-meter">
+                    <div id="strength-bar"></div>
+                </div>
+                <p id="strength-text">Password Strength: Weak</p>
+                <ul id="password-requirements">
+                    <li id="req-length" class="invalid">At least 8 characters</li>
+                    <li id="req-number" class="invalid">Contains a number</li>
+                    <li id="req-symbol" class="invalid">Contains a symbol (!@#$%)</li>
+                    <li id="req-upper" class="invalid">Contains uppercase letter</li>
+                </ul>
+            </div>
+
+            <button type="submit" id="submit-btn" disabled>Register</button>
+        </form>
+    </template>
+
+    <script src="/script.js"></script>
+</body>
+</html>

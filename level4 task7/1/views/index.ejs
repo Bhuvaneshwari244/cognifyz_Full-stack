@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 7: External APIs</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="/" data-link>Home</a>
+        <a href="/external" data-link>External API</a>
+    </nav>
+
+    <div id="app" class="container"></div>
+
+    <template id="home-template">
+        <h1>Advanced API Concepts</h1>
+        <p>This task demonstrates:</p>
+        <ul>
+            <li><strong>External API Integration:</strong> Fetching data from RandomUser.me</li>
+            <li><strong>Rate Limiting:</strong> Protecting the server from spam.</li>
+            <li><strong>Error Handling:</strong> Graceful failure messages.</li>
+        </ul>
+        <p>Go to <a href="/external" data-link style="color:blue">External API</a> to test it.</p>
+    </template>
+
+    <template id="external-template">
+        <h1>Third-Party User Data</h1>
+        <p>Data fetched from <code>https://randomuser.me/</code> via our Node Proxy.</p>
+        <button id="fetch-btn">Refresh Data</button>
+        <div id="loading" style="display:none; color:gray;">Loading external data...</div>
+        
+        <div id="external-grid" class="user-grid">
+            </div>
+    </template>
+
+    <script src="/script.js"></script>
+</body>
+</html>

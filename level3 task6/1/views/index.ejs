@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 6: Auth & DB</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="/" data-link>Home</a>
+        <a href="/register" data-link>Register</a>
+        <a href="/login" data-link id="nav-login">Login</a>
+        <a href="/users" data-link id="nav-users" style="display:none">User List (Secure)</a>
+        <a href="#" id="nav-logout" style="display:none; color: #e74c3c;">Logout</a>
+    </nav>
+
+    <div id="app" class="container"></div>
+
+    <template id="home-template">
+        <h1>Welcome to Task 6</h1>
+        <p>This app uses MongoDB and JWT Authentication.</p>
+        <p>Please <strong>Login</strong> to access the secure User List.</p>
+    </template>
+
+    <template id="register-template">
+        <h1>Register</h1>
+        <form id="register-form">
+            <div class="form-group"><label>Username</label><input type="text" id="reg-user" required></div>
+            <div class="form-group"><label>Password</label><input type="password" id="reg-pass" required></div>
+            <button type="submit" id="submit-btn">Create Account</button>
+        </form>
+    </template>
+
+    <template id="login-template">
+        <h1>Login</h1>
+        <form id="login-form">
+            <div class="form-group"><label>Username</label><input type="text" id="login-user" required></div>
+            <div class="form-group"><label>Password</label><input type="password" id="login-pass" required></div>
+            <button type="submit" id="submit-btn" style="background: green;">Login</button>
+        </form>
+    </template>
+
+    <template id="users-template">
+        <h1>Secure User Database</h1>
+        <p>Data retrieved from MongoDB (Protected Route).</p>
+        <ul id="user-list"></ul>
+    </template>
+
+    <script src="/script.js"></script>
+</body>
+</html>

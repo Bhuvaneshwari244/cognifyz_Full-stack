@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 8: Expert Features</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="/" data-link>Home</a>
+        <a href="/jobs" data-link>Background Jobs</a>
+        <a href="/cache" data-link>Caching</a>
+    </nav>
+
+    <div id="app" class="container"></div>
+
+    <template id="home-template">
+        <h1>Server-Side Expert</h1>
+        <p>This application demonstrates advanced Node.js concepts:</p>
+        <ul>
+            <li><strong>Middleware:</strong> Check your server console to see request logging.</li>
+            <li><strong>Job Queues:</strong> Non-blocking background tasks.</li>
+            <li><strong>Caching:</strong> Optimized API performance.</li>
+        </ul>
+    </template>
+
+    <template id="jobs-template">
+        <h1>Background Job System</h1>
+        <p>Simulate a heavy task (like sending 1000 emails) without freezing the UI.</p>
+        
+        <button id="start-job-btn">Start Heavy Task</button>
+        
+        <div id="job-status-card" style="display:none; margin-top:20px;" class="card">
+            <h3>Job ID: <span id="job-id">...</span></h3>
+            <p>Status: <b id="status-text">Pending</b></p>
+            <div class="progress-bar">
+                <div id="progress-fill" style="width: 0%;"></div>
+            </div>
+        </div>
+    </template>
+
+    <template id="cache-template">
+        <h1>Server-Side Caching</h1>
+        <p>First request takes time. Second request is instant.</p>
+        
+        <button id="fetch-data-btn">Fetch Data</button>
+        <button id="clear-display-btn" style="background:#7f8c8d">Clear Display</button>
+
+        <h3 id="source-indicator" style="margin-top:20px; color:#555;">Source: -</h3>
+        <div id="data-grid" class="user-grid"></div>
+    </template>
+
+    <script src="/script.js"></script>
+</body>
+</html>
